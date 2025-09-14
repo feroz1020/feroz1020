@@ -1,0 +1,15 @@
+git config --global user.name "mohammed.feroz"
+git config --global user.email "mohammed.feroz@email.com"
+git init = intialization
+git add .  = staging area=version controlled  
+git add file1 =one specific file
+git status
+git commit -m (-m for message)
+git status  = U=initialization, A=staging, M=committed (modified)
+A = now the files moved from working area to Staging area 
+git log = to see strings of commit, useful for restore
+git log –all
+git checkout (old string number) xxxxxx  = restore thefile to back
+git checkout master = switch to master
+get rm --cached file-1  = remove the staging content 
+git checkout -b FeatureA  (it will create new branch and it will shift from main to FeatureA Branch) 
