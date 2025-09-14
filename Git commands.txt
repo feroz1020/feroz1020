@@ -1,3 +1,6 @@
+Control +shift + ‘   (apostrophe)   = open the terminal
+Control + shift + p
+
 git config --global user.name "mohammed.feroz"
 git config --global user.email "mohammed.feroz@email.com"
 git init = intialization
